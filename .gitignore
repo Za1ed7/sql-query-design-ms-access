@@ -1,0 +1,6 @@
+*.laccdb
+*.ldb
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
